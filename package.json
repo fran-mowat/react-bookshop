@@ -1,6 +1,6 @@
 {
   "name": "app",
-  "homepage": "https://fran-mowat.github.io/react-book-demo",
+  "homepage": "https://fran-mowat.github.io/react-bookshop",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
