@@ -8,7 +8,7 @@ const FavouriteList = ({favourites, handleClearFavourites}) => {
             <div>
                 <h2>
                     Favourite Books 
-                    <button onClick={handleClearFavourites} style={{ marginLeft: '10px' }}>
+                    <br /><button onClick={handleClearFavourites} style={{ marginLeft: '10px' }}>
                         Clear Favourite List
                     </button>
                 </h2>
