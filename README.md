@@ -1,7 +1,8 @@
 # React Bookshop
 A bookshop application built with React and JavaScript. Browse a collection of books, search by title, save favourites and manage a shopping cart using drag-and-drop functionality.
 
-![React Bookshop interface](./public/images/interface-view.png)
+## Live Demo
+[Visit the Bookshop](https://fran-mowat.github.io/react-bookshop/)
 
 ## Features
 - **Book catalogue:** Browse a collection of books with cover images, authors, publication details and prices.
